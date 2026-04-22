@@ -1,0 +1,181 @@
+id: career_characteristics
+name: 职业特征问卷
+description: 评估您的行业贝塔、收入稳定性和职业阶段
+version: "1.0"
+
+dimensions:
+  - id: industry_beta
+    name: 行业贝塔
+    description: 职业收入与市场/经济周期的相关性
+  - id: income_stability
+    name: 收入稳定性
+    description: 职业收入的波动性和可预测性
+  - id: career_stage
+    name: 职业阶段
+    description: 职业发展周期和收入增长预期
+
+questions:
+  # 行业贝塔
+  - id: cc_beta_1
+    dimension_id: industry_beta
+    text: 您从事的行业属于以下哪种类型？
+    type: choice
+    options:
+      - value: 1
+        label: 强周期行业（房地产、建筑、钢铁、煤炭等）
+      - value: 2
+        label: 弱周期行业（制造业、零售等）
+      - value: 3
+        label: 相对稳定行业（教育、医疗、政府机构等）
+      - value: 4
+        label: 新兴/高增长行业（科技、互联网、新能源等）
+    required: true
+    weight: 1.0
+
+  - id: cc_beta_2
+    dimension_id: industry_beta
+    text: 您的工作业绩与宏观经济环境的关联程度？
+    type: choice
+    options:
+      - value: 1
+        label: 高度相关，经济不好时收入大幅下降
+      - value: 2
+        label: 中度相关，有一定影响
+      - value: 3
+        label: 轻度相关，影响有限
+      - value: 4
+        label: 几乎不相关，收入稳定
+    required: true
+    weight: 1.0
+
+  - id: cc_beta_3
+    dimension_id: industry_beta
+    text: 您所在公司的规模和发展阶段是？
+    type: choice
+    options:
+      - value: 1
+        label: 创业公司/早期阶段，波动极大
+      - value: 2
+        label: 中小企业，稳定性一般
+      - value: 3
+        label: 大公司，稳定性较好
+      - value: 4
+        label: 央企/国企/事业单位，非常稳定
+    required: true
+    weight: 1.0
+
+  - id: cc_beta_4
+    dimension_id: industry_beta
+    text: 您的职业是否需要经常出差或面临岗位调整风险？
+    type: choice
+    options:
+      - value: 1
+        label: 高频出差，且岗位更迭频繁
+      - value: 2
+        label: 有一定出差，岗位相对稳定
+      - value: 3
+        label: 出差不多，岗位较稳定
+      - value: 4
+        label: 基本无需出差，岗位非常稳定
+    required: true
+    weight: 0.8
+
+  # 收入稳定性
+  - id: cc_stab_1
+    dimension_id: income_stability
+    text: 您的主要收入来源是？
+    type: choice
+    options:
+      - value: 1
+        label: 纯工资收入，固定月薪
+      - value: 2
+        label: 工资为主，年底有奖金
+      - value: 3
+        label: 工资+提成/佣金
+      - value: 4
+        label: 多元化（工资+奖金+投资+副业）
+    required: true
+    weight: 1.0
+
+  - id: cc_stab_2
+    dimension_id: income_stability
+    text: 您对未来1-3年职业收入增长的预期？
+    type: choice
+    options:
+      - value: 1
+        label: 不确定，可能下降
+      - value: 2
+        label: 基本持平，变化不大
+      - value: 3
+        label: 有望小幅增长
+      - value: 4
+        label: 预计有显著增长
+    required: true
+    weight: 1.0
+
+  - id: cc_stab_3
+    dimension_id: income_stability
+    text: 您是否面临"人力资本高度集中"的风险？（即大部分收入依赖单一雇主）
+    type: choice
+    options:
+      - value: 1
+        label: 是，完全依赖单一雇主
+      - value: 2
+        label: 较大程度依赖，但有一定技能可迁移性
+      - value: 3
+        label: 有一定独立性，有副业或可迁移技能
+      - value: 4
+        label: 高度独立，有多元化技能和收入来源
+    required: true
+    weight: 1.0
+
+  # 职业阶段
+  - id: cc_stage_1
+    dimension_id: career_stage
+    text: 您在当前职业阶段的年限？
+    type: choice
+    options:
+      - value: 1
+        label: 刚入行（0-2年）
+      - value: 2
+        label: 成长期（3-5年）
+      - value: 3
+        label: 稳定期（6-15年）
+      - value: 4
+        label: 资深期（15年以上）
+    required: true
+    weight: 1.0
+
+  - id: cc_stage_2
+    dimension_id: career_stage
+    text: 您预计还会持续工作多少年？
+    type: choice
+    options:
+      - value: 1
+        label: 5年以内
+      - value: 2
+        label: 5-10年
+      - value: 3
+        label: 10-20年
+      - value: 4
+        label: 20年以上
+    required: true
+    weight: 1.0
+
+  - id: cc_stage_3
+    dimension_id: career_stage
+    text: 您目前处于人生的哪个阶段？
+    type: choice
+    options:
+      - value: 1
+        label: 单身/刚结婚，无子女，负担轻
+      - value: 2
+        label: 已婚有子女，子女较小，负担重
+      - value: 3
+        label: 已婚有子女，子女较大，负担减轻
+      - value: 4
+        label: 子女已独立，负担较轻
+      - value: 5
+        label: 接近或已退休
+    required: true
+    weight: 1.0

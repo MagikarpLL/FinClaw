@@ -1,0 +1,217 @@
+id: investment_exp
+name: 理财经验问卷
+description: 评估您的投资理财经验和知识水平
+version: "1.0"
+
+dimensions:
+  - id: investment_products
+    name: 投资品种
+    description: 您了解和使用过的投资产品类型
+  - id: investment_years
+    name: 投资年限
+    description: 您的投资经验时长
+  - id: investment_frequency
+    name: 投资频率
+    description: 您的投资操作频率
+
+questions:
+  - id: ie_products_1
+    dimension_id: investment_products
+    text: 您是否有过股票投资经验？
+    type: choice
+    options:
+      - value: 0
+        label: 从未投资过股票
+      - value: 1
+        label: 有过1年以下经验
+      - value: 2
+        label: 有过1-3年经验
+      - value: 3
+        label: 有过3-5年经验
+      - value: 4
+        label: 有5年以上经验，目前仍在投资
+    required: true
+    weight: 1.0
+
+  - id: ie_products_2
+    dimension_id: investment_products
+    text: 您是否买过公募基金？
+    type: choice
+    options:
+      - value: 0
+        label: 从未购买过
+      - value: 1
+        label: 偶尔买过
+      - value: 2
+        label: 有1-3年购买经验
+      - value: 3
+        label: 有3-5年购买经验
+      - value: 4
+        label: 有5年以上经验，目前仍在定投
+    required: true
+    weight: 1.0
+
+  - id: ie_products_3
+    dimension_id: investment_products
+    text: 您是否买过债券、国债或债券基金？
+    type: choice
+    options:
+      - value: 0
+        label: 从未购买过
+      - value: 1
+        label: 偶尔买过
+      - value: 2
+        label: 有1-3年购买经验
+      - value: 3
+        label: 有3-5年购买经验
+      - value: 4
+        label: 有5年以上经验
+    required: true
+    weight: 0.8
+
+  - id: ie_products_4
+    dimension_id: investment_products
+    text: 您是否投资过银行理财产品？
+    type: choice
+    options:
+      - value: 0
+        label: 从未购买过
+      - value: 1
+        label: 偶尔买过
+      - value: 2
+        label: 有1-3年购买经验
+      - value: 3
+        label: 有3-5年购买经验
+      - value: 4
+        label: 有5年以上经验
+    required: true
+    weight: 0.8
+
+  - id: ie_products_5
+    dimension_id: investment_products
+    text: 您是否了解或投资过黄金、原油等大宗商品？
+    type: choice
+    options:
+      - value: 0
+        label: 完全不了解
+      - value: 1
+        label: 听说过但没投资过
+      - value: 2
+        label: 有过少量投资经验
+      - value: 3
+        label: 有1-3年投资经验
+      - value: 4
+        label: 有3年以上投资经验
+    required: true
+    weight: 0.7
+
+  - id: ie_products_6
+    dimension_id: investment_products
+    text: 您是否投资过保险产品（理财型保险）？
+    type: choice
+    options:
+      - value: 0
+        label: 从未购买过
+      - value: 1
+        label: 偶尔买过
+      - value: 2
+        label: 有1-3年购买经验
+      - value: 3
+        label: 有3-5年购买经验
+      - value: 4
+        label: 有5年以上经验
+    required: true
+    weight: 0.6
+
+  - id: ie_products_7
+    dimension_id: investment_products
+    text: 您是否了解ETF（交易型开放式指数基金）？
+    type: choice
+    options:
+      - value: 0
+        label: 完全不了解
+      - value: 1
+        label: 听说过但没投资过
+      - value: 2
+        label: 有过少量投资经验
+      - value: 3
+        label: 有1-3年投资经验
+      - value: 4
+        label: 有3年以上投资经验
+    required: true
+    weight: 0.9
+
+  - id: ie_years_1
+    dimension_id: investment_years
+    text: 您的总投资理财经验有多少年？
+    type: number
+    unit: 年
+    min: 0
+    max: 50
+    required: true
+    weight: 1.0
+
+  - id: ie_freq_1
+    dimension_id: investment_frequency
+    text: 您平均每月的投资操作频率是？
+    type: choice
+    options:
+      - value: 1
+        label: 几乎不操作（买入后长期持有）
+      - value: 2
+        label: 偶尔操作（每季度1-2次）
+      - value: 3
+        label: 一般（每月1-2次）
+      - value: 4
+        label: 较频繁（每周1-2次）
+      - value: 5
+        label: 非常频繁（每周多次）
+    required: true
+    weight: 0.8
+
+  - id: ie_freq_2
+    dimension_id: investment_frequency
+    text: 您目前正在进行的投资产品有哪些？（可多选）
+    type: choice
+    multiple: true
+    options:
+      - value: 1
+        label: 银行存款
+      - value: 2
+        label: 货币基金
+      - value: 3
+        label: 债券/债券基金
+      - value: 4
+        label: 公募基金
+      - value: 5
+        label: 股票
+      - value: 6
+        label: ETF
+      - value: 7
+        label: 黄金/贵金属
+      - value: 8
+        label: 银行理财
+      - value: 9
+        label: 其他
+      - value: 0
+        label: 目前没有投资
+    required: true
+    weight: 1.0
+
+  - id: ie_knowledge_1
+    dimension_id: investment_products
+    text: 您对以下哪个投资术语最了解？
+    type: choice
+    options:
+      - value: 1
+        label: 年化收益率
+      - value: 2
+        label: 夏普比率
+      - value: 3
+        label: 最大回撤
+      - value: 4
+        label: 定投
+      - value: 5
+        label: 以上都了解
+    required: true
+    weight: 0.7

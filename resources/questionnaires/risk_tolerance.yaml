@@ -1,0 +1,237 @@
+id: risk_tolerance
+name: 风险承受力问卷
+description: 评估您的财务弹性、心理应激能力和回撤容忍度
+version: "1.0"
+
+dimensions:
+  - id: financial_elasticity
+    name: 财务弹性
+    description: 在极端情况下维持生活质量的能力
+  - id: psychological_stress
+    name: 心理应激
+    description: 在市场波动时的心理承受和调节能力
+  - id: drawdown_tolerance
+    name: 回撤容忍
+    description: 对投资组合短期亏损的接受程度
+
+questions:
+  # 财务弹性
+  - id: rt_fin_1
+    dimension_id: financial_elasticity
+    text: 如果您的投资组合在短期内亏损了20%，您的生活质量会受到多大影响？
+    type: choice
+    options:
+      - value: 1
+        label: 严重影响，可能需要动用存款或削减必要开支
+      - value: 2
+        label: 一定影响，但还能维持正常生活
+      - value: 3
+        label: 有些担心，但基本不影响生活
+      - value: 4
+        label: 完全不受影响，可以继续正常生活
+    required: true
+    weight: 1.0
+
+  - id: rt_fin_2
+    dimension_id: financial_elasticity
+    text: 如果突然失去主要收入来源（失业/生意失败），您能支撑多久？
+    type: choice
+    options:
+      - value: 1
+        label: 不到1个月
+      - value: 2
+        label: 1-3个月
+      - value: 3
+        label: 3-6个月
+      - value: 4
+        label: 6-12个月
+      - value: 5
+        label: 超过1年
+    required: true
+    weight: 1.0
+
+  - id: rt_fin_3
+    dimension_id: financial_elasticity
+    text: 您是否拥有商业保险（医疗险、重疾险、寿险等）？
+    type: choice
+    options:
+      - value: 0
+        label: 完全没有
+      - value: 1
+        label: 只有医保
+      - value: 2
+        label: 有医保 + 部分商业保险
+      - value: 3
+        label: 有较完善的商业保险配置
+    required: true
+    weight: 0.8
+
+  - id: rt_fin_4
+    dimension_id: financial_elasticity
+    text: 如果市场持续下跌超过1年，您是否有可能因为急需用钱而被迫割肉离场？
+    type: choice
+    options:
+      - value: 1
+        label: 很可能，生活中可能随时需要用到这笔钱
+      - value: 2
+        label: 有可能，虽然不会立刻用到但也不确定何时需要
+      - value: 3
+        label: 不太可能，这笔钱短期内不会动用
+      - value: 4
+        label: 肯定不会，这是一笔长期不会使用的资金
+    required: true
+    weight: 1.0
+
+  # 心理应激
+  - id: rt_psy_1
+    dimension_id: psychological_stress
+    text: 当您看到自己的投资组合单日亏损超过5%时，您通常会怎么做？
+    type: choice
+    options:
+      - value: 1
+        label: 非常焦虑，立刻想卖出止损
+      - value: 2
+        label: 比较焦虑，会考虑减仓
+      - value: 3
+        label: 有些担心，但会先观察一段时间
+      - value: 4
+        label: 冷静分析，不受短期波动影响
+    required: true
+    weight: 1.0
+
+  - id: rt_psy_2
+    dimension_id: psychological_stress
+    text: 如果您持有的股票连续下跌了30%，您会怎么做？
+    type: choice
+    options:
+      - value: 1
+        label: 非常恐慌，立即全部卖出
+      - value: 2
+        label: 焦虑，考虑减仓或清仓
+      - value: 3
+        label: 冷静分析，考虑加仓还是持有
+      - value: 4
+        label: 这是预期中的波动，不为所动
+    required: true
+    weight: 1.0
+
+  - id: rt_psy_3
+    dimension_id: psychological_stress
+    text: 当您的投资决策出现亏损时，您通常会责怪谁？
+    type: choice
+    options:
+      - value: 1
+        label: 责怪自己，后悔做了这个决定
+      - value: 2
+        label: 责怪给出建议的人或市场环境
+      - value: 3
+        label: 客观分析，认为这是正常的学习过程
+      - value: 4
+        label: 从不后悔，接受不确定性是投资的一部分
+    required: true
+    weight: 1.0
+
+  - id: rt_psy_4
+    dimension_id: psychological_stress
+    text: 您每天会花多少时间关注投资组合的涨跌？
+    type: choice
+    options:
+      - value: 1
+        label: 随时都在看（多次/小时）
+      - value: 2
+        label: 每天看好几次
+      - value: 3
+        label: 每天看一次
+      - value: 4
+        label: 偶尔看，不频繁
+      - value: 5
+        label: 基本不看，只关注长期表现
+    required: true
+    weight: 0.8
+
+  - id: rt_psy_5
+    dimension_id: psychological_stress
+    text: 当您周围的人都在讨论某只热门股票/基金时（且普遍赚钱），您会怎么做？
+    type: choice
+    options:
+      - value: 1
+        label: 立刻跟进，不想错过机会
+      - value: 2
+        label: 考虑少量买入试试
+      - value: 3
+        label: 先研究一下再决定
+      - value: 4
+        label: 不为所动，坚持自己的策略
+    required: true
+    weight: 1.0
+
+  # 回撤容忍
+  - id: rt_draw_1
+    dimension_id: drawdown_tolerance
+    text: 您能接受的单一投资品种最大回撤是多少？（回撤指从最高点到最低点的跌幅）
+    type: choice
+    options:
+      - value: 1
+        label: 5%以内
+      - value: 2
+        label: 10%以内
+      - value: 3
+        label: 20%以内
+      - value: 4
+        label: 30%以内
+      - value: 5
+        label: 50%以内可以接受
+    required: true
+    weight: 1.0
+
+  - id: rt_draw_2
+    dimension_id: drawdown_tolerance
+    text: 您能接受的年内投资组合最大亏损比例是多少？
+    type: choice
+    options:
+      - value: 1
+        label: 5%以内，不希望有太大波动
+      - value: 2
+        label: 10%以内
+      - value: 3
+        label: 15%-20%
+      - value: 4
+        label: 20%-30%
+      - value: 5
+        label: 30%以上没问题
+    required: true
+    weight: 1.0
+
+  - id: rt_draw_3
+    dimension_id: drawdown_tolerance
+    text: 假设您投入10万元，3年后变成7万元（亏损30%），但基本面没有变化，您会怎么做？
+    type: choice
+    options:
+      - value: 1
+        label: 立即止损卖出，不想再承担更多风险
+      - value: 2
+        label: 减仓一部分，降低风险
+      - value: 3
+        label: 保持现状，等待反弹
+      - value: 4
+        label: 逢低加仓，因为基本面没变价格更划算了
+    required: true
+    weight: 1.0
+
+  - id: rt_draw_4
+    dimension_id: drawdown_tolerance
+    text: 您投资时更关注的是？
+    type: choice
+    options:
+      - value: 1
+        label: 本金安全，不接受任何损失
+      - value: 2
+        label: 稳健增值，尽量减少回撤
+      - value: 3
+        label: 平衡考虑收益和风险
+      - value: 4
+        label: 追求高收益，能承受较大波动
+      - value: 5
+        label: 追求最高收益，愿意承担最大风险
+    required: true
+    weight: 1.0

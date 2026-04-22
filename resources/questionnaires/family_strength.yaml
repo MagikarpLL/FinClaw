@@ -1,0 +1,151 @@
+id: family_strength
+name: 家庭实力问卷
+description: 评估您的家庭经济状况和财务基础
+version: "1.0"
+
+dimensions:
+  - id: income_level
+    name: 收入水平
+    description: 家庭月/年收入状况
+  - id: asset_scale
+    name: 资产规模
+    description: 家庭总资产状况
+  - id: debt_situation
+    name: 负债情况
+    description: 家庭负债水平
+  - id: family_structure
+    name: 家庭结构
+    description: 家庭成员和负担情况
+
+questions:
+  - id: fs_income_1
+    dimension_id: income_level
+    text: 您的家庭月收入是多少？（单位：元）
+    type: number
+    unit: 元/月
+    min: 0
+    max: 1000000
+    required: true
+    weight: 1.0
+
+  - id: fs_income_2
+    dimension_id: income_level
+    text: 您的家庭年收入是多少？（单位：元）
+    type: number
+    unit: 元/年
+    min: 0
+    max: 10000000
+    required: true
+    weight: 1.0
+
+  - id: fs_asset_1
+    dimension_id: asset_scale
+    text: 您家庭的总资产大概是多少？（包括房产、存款、投资等，单位：万元）
+    type: number
+    unit: 万元
+    min: 0
+    max: 100000
+    required: true
+    weight: 1.0
+
+  - id: fs_asset_2
+    dimension_id: asset_scale
+    text: 您家庭的流动资产（可快速变现的资金）大概有多少？（单位：万元）
+    type: number
+    unit: 万元
+    min: 0
+    max: 10000
+    required: true
+    weight: 1.0
+
+  - id: fs_asset_3
+    dimension_id: asset_scale
+    text: 您家庭是否拥有房产？
+    type: choice
+    options:
+      - value: 0
+        label: 无房产
+      - value: 1
+        label: 有一套房产，还有房贷
+      - value: 2
+        label: 有一套房产，无房贷
+      - value: 3
+        label: 有两套及以上房产
+    required: true
+    weight: 0.8
+
+  - id: fs_debt_1
+    dimension_id: debt_situation
+    text: 您家庭的负债总额大概是多少？（包括房贷、车贷、消费贷等，单位：万元）
+    type: number
+    unit: 万元
+    min: 0
+    max: 10000
+    required: true
+    weight: 1.0
+
+  - id: fs_debt_2
+    dimension_id: debt_situation
+    text: 您家庭每月的固定支出（包括房贷/房租、生活费等）大概是多少？（单位：元）
+    type: number
+    unit: 元/月
+    min: 0
+    max: 100000
+    required: true
+    weight: 1.0
+
+  - id: fs_debt_3
+    dimension_id: debt_situation
+    text: 您的负债收入比（月负债/月收入）是？
+    type: choice
+    options:
+      - value: 1
+        label: 超过70%，风险较高
+      - value: 2
+        label: 50%-70%，偏高
+      - value: 3
+        label: 30%-50%，适中
+      - value: 4
+        label: 10%-30%，较低
+      - value: 5
+        label: 10%以下，几乎无负债
+    required: true
+    weight: 1.2
+
+  - id: fs_family_1
+    dimension_id: family_structure
+    text: 您家庭有几口人？
+    type: number
+    unit: 人
+    min: 1
+    max: 20
+    required: true
+    weight: 1.0
+
+  - id: fs_family_2
+    dimension_id: family_structure
+    text: 家庭成员中需要您抚养/赡养的有几人？
+    type: number
+    unit: 人
+    min: 0
+    max: 20
+    required: true
+    weight: 1.0
+
+  - id: fs_family_3
+    dimension_id: family_structure
+    text: 您的年龄阶段是？
+    type: choice
+    options:
+      - value: 1
+        label: 25岁以下（形成期）
+      - value: 2
+        label: 25-35岁（成长期）
+      - value: 3
+        label: 35-50岁（稳定期）
+      - value: 4
+        label: 50-60岁（维持期）
+      - value: 5
+        label: 60岁以上（退休期）
+    required: true
+    weight: 1.0

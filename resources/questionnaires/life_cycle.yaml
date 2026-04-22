@@ -1,0 +1,171 @@
+id: life_cycle
+name: 生命周期问卷
+description: 评估您的年龄、目标期限和流动性需求
+version: "1.0"
+
+dimensions:
+  - id: age
+    name: 年龄
+    description: 投资者的实际年龄和投资期限
+  - id: goal_timeline
+    name: 目标期限
+    description: 不同投资目标的预期实现时间
+  - id: liquidity_need
+    name: 流动性需求
+    description: 对资金变现能力的即时需求程度
+
+questions:
+  # 年龄
+  - id: lc_age_1
+    dimension_id: age
+    text: 您的年龄范围是？
+    type: choice
+    options:
+      - value: 1
+        label: 25岁以下
+      - value: 2
+        label: 25-35岁
+      - value: 3
+        label: 35-45岁
+      - value: 4
+        label: 45-55岁
+      - value: 5
+        label: 55-65岁
+      - value: 6
+        label: 65岁以上
+    required: true
+    weight: 1.0
+
+  - id: lc_age_2
+    dimension_id: age
+    text: 您距离法定退休年龄还有多久？
+    type: choice
+    options:
+      - value: 1
+        label: 已经退休
+      - value: 2
+        label: 5年以内
+      - value: 3
+        label: 5-15年
+      - value: 4
+        label: 15-25年
+      - value: 5
+        label: 25年以上
+    required: true
+    weight: 1.0
+
+  # 目标期限
+  - id: lc_goal_1
+    dimension_id: goal_timeline
+    text: 您进行投资的主要目标是什么？（选最重要的一个）
+    type: choice
+    options:
+      - value: 1
+        label: 保值增值，跑赢通胀
+      - value: 2
+        label: 积累子女教育金
+      - value: 3
+        label: 积累购房/养老资金
+      - value: 4
+        label: 追求更高收益，提升生活品质
+      - value: 5
+        label: 传承财富
+    required: true
+    weight: 1.0
+
+  - id: lc_goal_2
+    dimension_id: goal_timeline
+    text: 实现您的主要投资目标，您预计需要多长时间？
+    type: choice
+    options:
+      - value: 1
+        label: 1年以内
+      - value: 2
+        label: 1-3年
+      - value: 3
+        label: 3-5年
+      - value: 4
+        label: 5-10年
+      - value: 5
+        label: 10年以上
+    required: true
+    weight: 1.0
+
+  - id: lc_goal_3
+    dimension_id: goal_timeline
+    text: 您是否有明确的"不能亏损"的时间节点？（如3年后要买房付首付）
+    type: choice
+    options:
+      - value: 1
+        label: 有，且这个节点很重要，不能承担任何风险
+      - value: 2
+        label: 有，但有一定弹性，可以适当调整
+      - value: 3
+        label: 没有明确节点，期限相对灵活
+    required: true
+    weight: 1.0
+
+  # 流动性需求
+  - id: lc_liq_1
+    dimension_id: liquidity_need
+    text: 您预计未来1-2年内是否会需要一大笔钱？（如购房、教育、婚礼等）
+    type: choice
+    options:
+      - value: 1
+        label: 肯定会，有大额刚性支出计划
+      - value: 2
+        label: 可能，根据情况决定
+      - value: 3
+        label: 不太可能，没有大额支出计划
+      - value: 4
+        label: 肯定不会，流动性需求很低
+    required: true
+    weight: 1.0
+
+  - id: lc_liq_2
+    dimension_id: liquidity_need
+    text: 您希望投资组合中有多大的比例可以随时变现而几乎不受损失？
+    type: choice
+    options:
+      - value: 1
+        label: 80%以上需要高流动性
+      - value: 2
+        label: 50%左右需要保持流动性
+      - value: 3
+        label: 20-30%保持流动性即可
+      - value: 4
+        label: 可以接受较低流动性，追求更高收益
+    required: true
+    weight: 1.0
+
+  - id: lc_liq_3
+    dimension_id: liquidity_need
+    text: 您是否已经有足够的保险保障（医疗险、重疾险、寿险等）来应对突发风险？
+    type: choice
+    options:
+      - value: 0
+        label: 完全没有保障
+      - value: 1
+        label: 只有基本医保
+      - value: 2
+        label: 有部分商业保险，但不全面
+      - value: 3
+        label: 有较完善的保险配置
+    required: true
+    weight: 0.8
+
+  - id: lc_liq_4
+    dimension_id: liquidity_need
+    text: 如果遇到紧急情况（失业、重大疾病等），您是否有其他资产可以动用？
+    type: choice
+    options:
+      - value: 1
+        label: 没有，需要完全依赖投资收益
+      - value: 2
+        label: 有一些，但很有限
+      - value: 3
+        label: 有较充足的应急资金
+      - value: 4
+        label: 有完善的安全网（家庭支持、保险、应急资金）
+    required: true
+    weight: 1.0

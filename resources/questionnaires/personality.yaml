@@ -1,0 +1,767 @@
+id: personality
+name: 性格特质问卷
+description: 评估您的大五人格特质和行为偏差倾向
+version: "1.0"
+
+dimensions:
+  - id: openness
+    name: 开放性
+    description: 对新事物的好奇心、想象力和创造力
+  - id: conscientiousness
+    name: 责任心
+    description: 自律、责任感、成就导向
+  - id: extraversion
+    name: 外向性
+    description: 社交活跃度、活力和积极情绪
+  - id: agreeableness
+    name: 宜人性
+    description: 信任他人、合作性和同理心
+  - id: neuroticism
+    name: 情绪稳定性
+    description: 情绪波动和抗压能力
+  - id: loss_aversion
+    name: 损失厌恶
+    description: 对亏损的痛苦感强于盈利的快感
+  - id: time_preference
+    name: 时间偏好
+    description: 即时满足 vs 延迟满足
+  - id: overconfidence
+    name: 过度自信
+    description: 高估自己的判断准确率
+  - id: herding
+    name: 从众心理
+    description: 受他人行为影响的程度
+  - id: anchoring
+    name: 锚定效应
+    description: 被初始信息或他人建议影响的程度
+  - id: disposition
+    name: 处置效应
+    description: 盈利时过早卖出、亏损时死守
+
+questions:
+  # ==================== 大五人格 - 开放性 ====================
+  - id: op_1
+    dimension_id: openness
+    text: 我喜欢尝试新的活动和体验
+    type: choice
+    options:
+      - value: 1
+        label: 完全不符合
+      - value: 2
+        label: 比较不符合
+      - value: 3
+        label: 中立
+      - value: 4
+        label: 比较符合
+      - value: 5
+        label: 完全符合
+    required: true
+    weight: 1.0
+
+  - id: op_2
+    dimension_id: openness
+    text: 我对艺术和文化有浓厚兴趣
+    type: choice
+    options:
+      - value: 1
+        label: 完全不符合
+      - value: 2
+        label: 比较不符合
+      - value: 3
+        label: 中立
+      - value: 4
+        label: 比较符合
+      - value: 5
+        label: 完全符合
+    required: true
+    weight: 1.0
+
+  - id: op_3
+    dimension_id: openness
+    text: 我善于抽象思维，喜欢思考哲学问题
+    type: choice
+    options:
+      - value: 1
+        label: 完全不符合
+      - value: 2
+        label: 比较不符合
+      - value: 3
+        label: 中立
+      - value: 4
+        label: 比较符合
+      - value: 5
+        label: 完全符合
+    required: true
+    weight: 1.0
+
+  - id: op_4
+    dimension_id: openness
+    text: 我喜欢探索不同的观点和做事方式
+    type: choice
+    options:
+      - value: 1
+        label: 完全不符合
+      - value: 2
+        label: 比较不符合
+      - value: 3
+        label: 中立
+      - value: 4
+        label: 比较符合
+      - value: 5
+        label: 完全符合
+    required: true
+    weight: 1.0
+
+  # ==================== 大五人格 - 责任心 ====================
+  - id: co_1
+    dimension_id: conscientiousness
+    text: 我会提前规划并按时完成任务
+    type: choice
+    options:
+      - value: 1
+        label: 完全不符合
+      - value: 2
+        label: 比较不符合
+      - value: 3
+        label: 中立
+      - value: 4
+        label: 比较符合
+      - value: 5
+        label: 完全符合
+    required: true
+    weight: 1.0
+
+  - id: co_2
+    dimension_id: conscientiousness
+    text: 我做事有条理，注重细节
+    type: choice
+    options:
+      - value: 1
+        label: 完全不符合
+      - value: 2
+        label: 比较不符合
+      - value: 3
+        label: 中立
+      - value: 4
+        label: 比较符合
+      - value: 5
+        label: 完全符合
+    required: true
+    weight: 1.0
+
+  - id: co_3
+    dimension_id: conscientiousness
+    text: 我对自己的目标有清晰的规划
+    type: choice
+    options:
+      - value: 1
+        label: 完全不符合
+      - value: 2
+        label: 比较不符合
+      - value: 3
+        label: 中立
+      - value: 4
+        label: 比较符合
+      - value: 5
+        label: 完全符合
+    required: true
+    weight: 1.0
+
+  - id: co_4
+    dimension_id: conscientiousness
+    text: 我能够克制即时满足，坚持长期目标
+    type: choice
+    options:
+      - value: 1
+        label: 完全不符合
+      - value: 2
+        label: 比较不符合
+      - value: 3
+        label: 中立
+      - value: 4
+        label: 比较符合
+      - value: 5
+        label: 完全符合
+    required: true
+    weight: 1.0
+
+  - id: co_5
+    dimension_id: conscientiousness
+    text: 我值得信赖，会履行承诺
+    type: choice
+    options:
+      - value: 1
+        label: 完全不符合
+      - value: 2
+        label: 比较不符合
+      - value: 3
+        label: 中立
+      - value: 4
+        label: 比较符合
+      - value: 5
+        label: 完全符合
+    required: true
+    weight: 1.0
+
+  # ==================== 大五人格 - 外向性 ====================
+  - id: ex_1
+    dimension_id: extraversion
+    text: 我在社交场合感到自在和活跃
+    type: choice
+    options:
+      - value: 1
+        label: 完全不符合
+      - value: 2
+        label: 比较不符合
+      - value: 3
+        label: 中立
+      - value: 4
+        label: 比较符合
+      - value: 5
+        label: 完全符合
+    required: true
+    weight: 1.0
+
+  - id: ex_2
+    dimension_id: extraversion
+    text: 我喜欢与他人交流和分享想法
+    type: choice
+    options:
+      - value: 1
+        label: 完全不符合
+      - value: 2
+        label: 比较不符合
+      - value: 3
+        label: 中立
+      - value: 4
+        label: 比较符合
+      - value: 5
+        label: 完全符合
+    required: true
+    weight: 1.0
+
+  - id: ex_3
+    dimension_id: extraversion
+    text: 我在空闲时间喜欢参加社交活动
+    type: choice
+    options:
+      - value: 1
+        label: 完全不符合
+      - value: 2
+        label: 比较不符合
+      - value: 3
+        label: 中立
+      - value: 4
+        label: 比较符合
+      - value: 5
+        label: 完全符合
+    required: true
+    weight: 1.0
+
+  - id: ex_4
+    dimension_id: extraversion
+    text: 我通常精力充沛，保持积极乐观
+    type: choice
+    options:
+      - value: 1
+        label: 完全不符合
+      - value: 2
+        label: 比较不符合
+      - value: 3
+        label: 中立
+      - value: 4
+        label: 比较符合
+      - value: 5
+        label: 完全符合
+    required: true
+    weight: 1.0
+
+  # ==================== 大五人格 - 宜人性 ====================
+  - id: ag_1
+    dimension_id: agreeableness
+    text: 我相信大多数人是善意的
+    type: choice
+    options:
+      - value: 1
+        label: 完全不符合
+      - value: 2
+        label: 比较不符合
+      - value: 3
+        label: 中立
+      - value: 4
+        label: 比较符合
+      - value: 5
+        label: 完全符合
+    required: true
+    weight: 1.0
+
+  - id: ag_2
+    dimension_id: agreeableness
+    text: 我愿意帮助有需要的人
+    type: choice
+    options:
+      - value: 1
+        label: 完全不符合
+      - value: 2
+        label: 比较不符合
+      - value: 3
+        label: 中立
+      - value: 4
+        label: 比较符合
+      - value: 5
+        label: 完全符合
+    required: true
+    weight: 1.0
+
+  - id: ag_3
+    dimension_id: agreeableness
+    text: 我尽量避免与他人发生冲突
+    type: choice
+    options:
+      - value: 1
+        label: 完全不符合
+      - value: 2
+        label: 比较不符合
+      - value: 3
+        label: 中立
+      - value: 4
+        label: 比较符合
+      - value: 5
+        label: 完全符合
+    required: true
+    weight: 1.0
+
+  - id: ag_4
+    dimension_id: agreeableness
+    text: 我能理解并尊重他人的不同观点
+    type: choice
+    options:
+      - value: 1
+        label: 完全不符合
+      - value: 2
+        label: 比较不符合
+      - value: 3
+        label: 中立
+      - value: 4
+        label: 比较符合
+      - value: 5
+        label: 完全符合
+    required: true
+    weight: 1.0
+
+  # ==================== 大五人格 - 情绪稳定性 ====================
+  - id: ne_1
+    dimension_id: neuroticism
+    text: 我在压力下容易感到焦虑
+    type: choice
+    options:
+      - value: 1
+        label: 完全不符合
+      - value: 2
+        label: 比较不符合
+      - value: 3
+        label: 中立
+      - value: 4
+        label: 比较符合
+      - value: 5
+        label: 完全符合
+    required: true
+    weight: 1.0
+
+  - id: ne_2
+    dimension_id: neuroticism
+    text: 我的情绪波动较大，容易起伏
+    type: choice
+    options:
+      - value: 1
+        label: 完全不符合
+      - value: 2
+        label: 比较不符合
+      - value: 3
+        label: 中立
+      - value: 4
+        label: 比较符合
+      - value: 5
+        label: 完全符合
+    required: true
+    weight: 1.0
+
+  - id: ne_3
+    dimension_id: neuroticism
+    text: 我容易担心各种可能的问题
+    type: choice
+    options:
+      - value: 1
+        label: 完全不符合
+      - value: 2
+        label: 比较不符合
+      - value: 3
+        label: 中立
+      - value: 4
+        label: 比较符合
+      - value: 5
+        label: 完全符合
+    required: true
+    weight: 1.0
+
+  - id: ne_4
+    dimension_id: neuroticism
+    text: 我能够冷静应对突发情况
+    type: choice
+    options:
+      - value: 1
+        label: 完全不符合
+      - value: 2
+        label: 比较不符合
+      - value: 3
+        label: 中立
+      - value: 4
+        label: 比较符合
+      - value: 5
+        label: 完全符合
+    required: true
+    weight: 1.0
+
+  # ==================== 行为偏差 - 损失厌恶 ====================
+  - id: bd_loss_1
+    dimension_id: loss_aversion
+    text: 亏损1000元带来的痛苦感，与盈利1000元带来的愉悦感相比：
+    type: choice
+    options:
+      - value: 1
+        label: 亏损的痛苦感约是盈利愉悦感的5倍以上
+      - value: 2
+        label: 亏损的痛苦感约是盈利愉悦感的2-3倍
+      - value: 3
+        label: 痛苦感和愉悦感大致相等
+      - value: 4
+        label: 盈利的愉悦感略强于亏损的痛苦感
+      - value: 5
+        label: 盈利的愉悦感明显强于亏损的痛苦感
+    required: true
+    weight: 1.0
+
+  - id: bd_loss_2
+    dimension_id: loss_aversion
+    text: 在已经盈利的情况下，我更担心的是：
+    type: choice
+    options:
+      - value: 1
+        label: 盈利回吐，变成亏损
+      - value: 2
+        label: 各占一半
+      - value: 3
+        label: 错过更多盈利机会
+    required: true
+    weight: 1.0
+
+  - id: bd_loss_3
+    dimension_id: loss_aversion
+    text: 我倾向于在什么时候更活跃地关注市场？
+    type: choice
+    options:
+      - value: 1
+        label: 亏损时更频繁查看，想找到解套的机会
+      - value: 2
+        label: 盈亏时都会关注
+      - value: 3
+        label: 盈利时更关注，想保住利润
+      - value: 4
+        label: 不太受盈亏影响，定期查看
+    required: true
+    weight: 1.0
+
+  - id: bd_loss_4
+    dimension_id: loss_aversion
+    text: 如果一只股票从10元涨到12元后又跌回10元，我会认为：
+    type: choice
+    options:
+      - value: 1
+        label: 这是重大损失，我应该早点卖出
+      - value: 2
+        label: 这是平手，没有输赢
+      - value: 3
+        label: 这是市场波动，不影响我对这只股票的看法
+    required: true
+    weight: 1.0
+
+  # ==================== 行为偏差 - 时间偏好 ====================
+  - id: bd_time_1
+    dimension_id: time_preference
+    text: 您更倾向于？
+    type: choice
+    options:
+      - value: 1
+        label: 立刻获得500元
+      - value: 2
+        label: 等一周后获得550元
+      - value: 3
+        label: 等一个月后获得600元
+      - value: 4
+        label: 等一年后获得800元
+    required: true
+    weight: 1.0
+
+  - id: bd_time_2
+    dimension_id: time_preference
+    text: 您更看重当下的享受还是未来的更大收益？
+    type: choice
+    options:
+      - value: 1
+        label: 一定是要当下享受，未来太不确定
+      - value: 2
+        label: 偏重当下，但会考虑一定未来
+      - value: 3
+        label: 平衡考虑当下和未来
+      - value: 4
+        label: 偏重未来，愿意等待
+      - value: 5
+        label: 极度重视未来，愿意牺牲当下
+    required: true
+    weight: 1.0
+
+  - id: bd_time_3
+    dimension_id: time_preference
+    text: 您能接受一项投资多久不见收益？
+    type: choice
+    options:
+      - value: 1
+        label: 1个月以内
+      - value: 2
+        label: 3-6个月
+      - value: 3
+        label: 6-12个月
+      - value: 4
+        label: 1-2年
+      - value: 5
+        label: 2年以上没问题
+    required: true
+    weight: 1.0
+
+  # ==================== 行为偏差 - 过度自信 ====================
+  - id: bd_over_1
+    dimension_id: overconfidence
+    text: 您认为自己的投资水平在所有人中处于什么位置？
+    type: choice
+    options:
+      - value: 1
+        label: 倒数30%
+      - value: 2
+        label: 中等偏下
+      - value: 3
+        label: 中等
+      - value: 4
+        label: 中等偏上
+      - value: 5
+        label: 前10%
+    required: true
+    weight: 1.0
+
+  - id: bd_over_2
+    dimension_id: overconfidence
+    text: 您过去做的投资决策，准确率大概有多少？
+    type: choice
+    options:
+      - value: 1
+        label: 30%以下
+      - value: 2
+        label: 30%-50%
+      - value: 3
+        label: 50%-70%
+      - value: 4
+        label: 70%-85%
+      - value: 5
+        label: 85%以上
+    required: true
+    weight: 1.0
+
+  - id: bd_over_3
+    dimension_id: overconfidence
+    text: 当您对某只股票做了研究并决定买入后，您有多大把握它会涨？
+    type: choice
+    options:
+      - value: 1
+        label: 50%以下，基本靠运气
+      - value: 2
+        label: 50%-65%
+      - value: 3
+        label: 65%-80%
+      - value: 4
+        label: 80%以上，很有信心
+    required: true
+    weight: 1.0
+
+  - id: bd_over_4
+    dimension_id: overconfidence
+    text: 您认为自己获取信息和分析投资标的能力如何？
+    type: choice
+    options:
+      - value: 1
+        label: 比大多数人差
+      - value: 2
+        label: 和大多数人差不多
+      - value: 3
+        label: 比大多数人略好
+      - value: 4
+        label: 比大多数人好很多
+    required: true
+    weight: 1.0
+
+  # ==================== 行为偏差 - 从众心理 ====================
+  - id: bd_herd_1
+    dimension_id: herding
+    text: 当您周围的人都在讨论并买入某只股票时（普遍赚钱），您会怎么做？
+    type: choice
+    options:
+      - value: 1
+        label: 立刻跟进，不想错过机会
+      - value: 2
+        label: 考虑少量买入
+      - value: 3
+        label: 先研究一下再决定
+      - value: 4
+        label: 不为所动，甚至考虑卖出
+    required: true
+    weight: 1.0
+
+  - id: bd_herd_2
+    dimension_id: herding
+    text: 您做投资决策时，受"专家"或"大V"建议的影响程度？
+    type: choice
+    options:
+      - value: 1
+        label: 经常直接采纳
+      - value: 2
+        label: 偶尔参考
+      - value: 3
+        label: 仅供参考，自己分析为主
+      - value: 4
+        label: 完全不参考，只信自己的判断
+    required: true
+    weight: 1.0
+
+  - id: bd_herd_3
+    dimension_id: herding
+    text: 当您看到某只股票的技术图形呈现"突破"形态时，您会：
+    type: choice
+    options:
+      - value: 1
+        label: 立刻追入，因为形态很好
+      - value: 2
+        label: 考虑轻仓介入
+      - value: 3
+        label: 先观察确认后再决定
+      - value: 4
+        label: 不受形态影响，等待自己的时机
+    required: true
+    weight: 1.0
+
+  # ==================== 行为偏差 - 锚定效应 ====================
+  - id: bd_anch_1
+    dimension_id: anchoring
+    text: 您买入一只股票后，会经常关注自己的买入价格吗？
+    type: choice
+    options:
+      - value: 1
+        label: 几乎每次看股票都会想到买入价
+      - value: 2
+        label: 经常想到
+      - value: 3
+        label: 偶尔想到
+      - value: 4
+        label: 很少想到，只关注当前价值
+    required: true
+    weight: 1.0
+
+  - id: bd_anch_2
+    dimension_id: anchoring
+    text: 当您持有的股票跌到"心理价位"时，您会？
+    type: choice
+    options:
+      - value: 1
+        label: 一定要等到跌到这个价才考虑卖
+      - value: 2
+        label: 会参考这个价位，但也会考虑其他因素
+      - value: 3
+        label: 很少被锚定，根据实际情况判断
+    required: true
+    weight: 1.0
+
+  - id: bd_anch_3
+    dimension_id: anchoring
+    text: 券商或媒体推荐的"目标价"对您的决策影响程度？
+    type: choice
+    options:
+      - value: 1
+        label: 很大，经常作为买卖依据
+      - value: 2
+        label: 有一定参考价值
+      - value: 3
+        label: 只是参考，不作为主要依据
+      - value: 4
+        label: 完全不看，只相信自己的分析
+    required: true
+    weight: 1.0
+
+  # ==================== 行为偏差 - 处置效应 ====================
+  - id: bd_disp_1
+    dimension_id: disposition
+    text: 您的股票盈利时，您通常会？
+    type: choice
+    options:
+      - value: 1
+        label: 尽快获利了结，怕回吐
+      - value: 2
+        label: 适当减仓，保留部分仓位
+      - value: 3
+        label: 持有不动，让利润奔跑
+      - value: 4
+        label: 考虑加仓
+    required: true
+    weight: 1.0
+
+  - id: bd_disp_2
+    dimension_id: disposition
+    text: 您的股票亏损时，您通常会？
+    type: choice
+    options:
+      - value: 1
+        label: 立即止损，承认错误
+      - value: 2
+        label: 减仓控制损失
+      - value: 3
+        label: 持有等待反弹
+      - value: 4
+        label: 逢低加仓，摊薄成本
+    required: true
+    weight: 1.0
+
+  - id: bd_disp_3
+    dimension_id: disposition
+    text: 面对"卖出亏损持仓"和"卖出盈利持仓"两个选择时，您更倾向于？
+    type: choice
+    options:
+      - value: 1
+        label: 卖出亏损的，保留盈利的（卖出失败者）
+      - value: 2
+        label: 无明显偏好
+      - value: 3
+        label: 卖出盈利的，保留亏损的（止损困难）
+    required: true
+    weight: 1.0
+
+  - id: bd_disp_4
+    dimension_id: disposition
+    text: 您持有亏损股票的理由通常是什么？
+    type: choice
+    options:
+      - value: 1
+        label: 相信它会涨回来
+      - value: 2
+        label: 已经跌这么多了，卖出没意义
+      - value: 3
+        label: 不愿承认亏损是自己的错误
+      - value: 4
+        label: 经过分析认为基本面没变，可以持有
+    required: true
+    weight: 1.0

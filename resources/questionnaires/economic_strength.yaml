@@ -1,0 +1,215 @@
+id: economic_strength
+name: 经济实力问卷
+description: 评估您的收入稳定性、资产结构和负债状况
+version: "1.0"
+
+dimensions:
+  - id: income
+    name: 收入状况
+    description: 收入的稳定性、增长性和多样性
+  - id: assets
+    name: 资产状况
+    description: 总资产规模、流动性和资产结构
+  - id: debt
+    name: 负债状况
+    description: 负债规模、结构和偿债压力
+
+questions:
+  # 收入状况
+  - id: es_income_1
+    dimension_id: income
+    text: 您的月收入（税后）大概在什么范围？
+    type: number
+    unit: 元
+    required: true
+    weight: 1.0
+
+  - id: es_income_2
+    dimension_id: income
+    text: 您的年收入是否稳定？
+    type: choice
+    options:
+      - value: 1
+        label: 非常不稳定，经常有波动或中断
+      - value: 2
+        label: 比较不稳定，偶尔有较大波动
+      - value: 3
+        label: 基本稳定，变化不大
+      - value: 4
+        label: 非常稳定，逐年稳步增长
+    required: true
+    weight: 1.0
+
+  - id: es_income_3
+    dimension_id: income
+    text: 您的收入来源结构是？
+    type: choice
+    options:
+      - value: 1
+        label: 单一工作收入，极度依赖
+      - value: 2
+        label: 以工作收入为主，有少量副业/投资收益
+      - value: 3
+        label: 工作收入占约一半，另一半来自其他来源
+      - value: 4
+        label: 多元化收入，工作、投资、副业均衡
+    required: true
+    weight: 1.0
+
+  - id: es_income_4
+    dimension_id: income
+    text: 您每月必要支出（房租/房贷、生活费、子女教育等）占月收入的比例？
+    type: choice
+    options:
+      - value: 1
+        label: 超过80%，几乎没有结余
+      - value: 2
+        label: 60%-80%，结余有限
+      - value: 3
+        label: 40%-60%，有一定结余
+      - value: 4
+        label: 40%以下，结余充裕
+    required: true
+    weight: 1.0
+
+  # 资产状况
+  - id: es_assets_1
+    dimension_id: assets
+    text: 您目前拥有的总资产（不含自住房）大概在什么范围？
+    type: choice
+    options:
+      - value: 1
+        label: 10万元以下
+      - value: 2
+        label: 10-50万元
+      - value: 3
+        label: 50-200万元
+      - value: 4
+        label: 200-500万元
+      - value: 5
+        label: 500万元以上
+    required: true
+    weight: 1.0
+
+  - id: es_assets_2
+    dimension_id: assets
+    text: 您的流动资产（现金、活期理财、货币基金等）占总资产的比例？
+    type: choice
+    options:
+      - value: 1
+        label: 5%以下，几乎都是固定资产
+      - value: 2
+        label: 5%-15%
+      - value: 3
+        label: 15%-30%
+      - value: 4
+        label: 30%-50%
+      - value: 5
+        label: 50%以上
+    required: true
+    weight: 1.0
+
+  - id: es_assets_3
+    dimension_id: assets
+    text: 您是否有应急储备金（能覆盖3-6个月支出的现金）？
+    type: choice
+    options:
+      - value: 1
+        label: 完全没有
+      - value: 2
+        label: 有，但不足1个月支出
+      - value: 3
+        label: 有，能覆盖1-3个月
+      - value: 4
+        label: 有，能覆盖3-6个月
+      - value: 5
+        label: 有，能覆盖6个月以上
+    required: true
+    weight: 1.0
+
+  - id: es_assets_4
+    dimension_id: assets
+    text: 您目前是否持有投资资产（股票、基金、债券、理财等）？
+    type: choice
+    options:
+      - value: 1
+        label: 完全没有投资任何产品
+      - value: 2
+        label: 有，但总市值小于10万
+      - value: 3
+        label: 有，市值在10-50万之间
+      - value: 4
+        label: 有，市值在50-200万之间
+      - value: 5
+        label: 有，市值超过200万
+    required: true
+    weight: 1.0
+
+  # 负债状况
+  - id: es_debt_1
+    dimension_id: debt
+    text: 您目前是否有未还清的负债（房贷、车贷、消费贷、信用卡等）？
+    type: choice
+    options:
+      - value: 0
+        label: 无任何负债
+      - value: 1
+        label: 有，但总额小于20万
+      - value: 2
+        label: 有，总额在20-100万之间
+      - value: 3
+        label: 有，总额在100-300万之间
+      - value: 4
+        label: 有，总额在300万以上
+    required: true
+    weight: 1.0
+
+  - id: es_debt_2
+    dimension_id: debt
+    text: 您的月供支出（还债）占月收入的比例？
+    type: choice
+    options:
+      - value: 1
+        label: 超过50%，压力很大
+      - value: 2
+        label: 30%-50%，有一定压力
+      - value: 3
+        label: 20%-30%，压力适中
+      - value: 4
+        label: 20%以下，压力较小
+      - value: 5
+        label: 无负债或比例很低
+    required: true
+    weight: 1.0
+
+  - id: es_debt_3
+    dimension_id: debt
+    text: 您对自己未来偿还负债的能力信心如何？
+    type: choice
+    options:
+      - value: 1
+        label: 担心无法按时偿还
+      - value: 2
+        label: 有些担忧
+      - value: 3
+        label: 基本有信心
+      - value: 4
+        label: 非常有信心
+    required: true
+    weight: 1.0
+
+  - id: es_debt_4
+    dimension_id: debt
+    text: 您的负债结构主要是？
+    type: choice
+    options:
+      - value: 1
+        label: 高息负债（消费贷、信用卡分期等）
+      - value: 2
+        label: 混合负债（部分房贷/车贷+消费贷）
+      - value: 3
+        label: 低息负债为主（主要是房贷，且利率不高）
+      - value: 4
+        label: 无负债或极低利率负债
+    required: true
+    weight: 1.0

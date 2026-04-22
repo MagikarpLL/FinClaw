@@ -1,0 +1,276 @@
+id: cognitive_level
+name: 认知水平问卷
+description: 评估您的投资知识储备、信息获取能力和理解能力
+version: "1.0"
+
+dimensions:
+  - id: knowledge
+    name: 投资知识
+    description: 对投资品种、风险概念、基本分析方法的理解程度
+  - id: information
+    name: 信息获取
+    description: 获取市场信息和分析信息的渠道与能力
+  - id: understanding
+    name: 理解能力
+    description: 对复杂金融产品和策略的理解程度
+
+questions:
+  # 投资知识 - 基础概念
+  - id: ck_1
+    dimension_id: knowledge
+    text: 您是否了解"年化收益率"的概念？（年化收益率是将投资期限不满一年或超过一年的收益率折算为一年的收益率）
+    type: choice
+    options:
+      - value: 1
+        label: 完全不了解
+      - value: 2
+        label: 听说过但不太理解
+      - value: 3
+        label: 理解基本概念
+      - value: 4
+        label: 能准确计算和应用
+    required: true
+    weight: 1.0
+
+  - id: ck_2
+    dimension_id: knowledge
+    text: 您是否了解"波动率"对投资风险的影响？
+    type: choice
+    options:
+      - value: 1
+        label: 完全不了解
+      - value: 2
+        label: 听说过但不理解
+      - value: 3
+        label: 理解概念但不会应用
+      - value: 4
+        label: 理解并能应用于实际决策
+    required: true
+    weight: 1.0
+
+  - id: ck_3
+    dimension_id: knowledge
+    text: 您是否了解"夏普比率"？（衡量投资组合风险调整后收益的指标）
+    type: choice
+    options:
+      - value: 1
+        label: 完全不了解
+      - value: 2
+        label: 听说过但不太理解
+      - value: 3
+        label: 理解概念，知道越大越好
+      - value: 4
+        label: 理解计算逻辑，能用于产品比较
+    required: true
+    weight: 1.0
+
+  - id: ck_4
+    dimension_id: knowledge
+    text: 您是否了解"定投"（定期定额投资）的原理和适用场景？
+    type: choice
+    options:
+      - value: 1
+        label: 完全不了解
+      - value: 2
+        label: 听说过但不清楚原理
+      - value: 3
+        label: 理解原理，但不确定适用条件
+      - value: 4
+        label: 完全理解，能根据情况判断是否适合
+    required: true
+    weight: 1.0
+
+  - id: ck_5
+    dimension_id: knowledge
+    text: 您是否了解"分散投资"降低风险的原理？（不同资产相关性低时，组合风险低于单个资产）
+    type: choice
+    options:
+      - value: 1
+        label: 完全不了解
+      - value: 2
+        label: 听说过但不理解原理
+      - value: 3
+        label: 理解原理，但不知道如何应用
+      - value: 4
+        label: 理解原理，能主动构建分散组合
+    required: true
+    weight: 1.0
+
+  # 投资知识 - 产品理解
+  - id: ck_6
+    dimension_id: knowledge
+    text: 您是否了解股票、债券、基金三者的基本区别和风险收益特征？
+    type: choice
+    options:
+      - value: 1
+        label: 完全不了解
+      - value: 2
+        label: 了解基本概念，但分不清细节
+      - value: 3
+        label: 理解三者基本区别和风险差异
+      - value: 4
+        label: 完全理解，能清晰阐述并应用于资产配置
+    required: true
+    weight: 1.0
+
+  - id: ck_7
+    dimension_id: knowledge
+    text: 您是否了解"市盈率"（P/E）的基本含义和用途？
+    type: choice
+    options:
+      - value: 1
+        label: 完全不了解
+      - value: 2
+        label: 听说过但不知道含义
+      - value: 3
+        label: 知道是估值指标，但不会用
+      - value: 4
+        label: 理解含义，能结合行业判断高低
+    required: true
+    weight: 1.0
+
+  - id: ck_8
+    dimension_id: knowledge
+    text: 您是否了解"通胀"对实际购买力的影响？
+    type: choice
+    options:
+      - value: 1
+        label: 完全不了解
+      - value: 2
+        label: 知道通胀存在，但不理解影响
+      - value: 3
+        label: 理解通胀侵蚀购买力
+      - value: 4
+        label: 理解通胀，并知道如何对冲
+    required: true
+    weight: 1.0
+
+  # 信息获取能力
+  - id: ci_1
+    dimension_id: information
+    text: 您通常通过哪些渠道获取投资相关信息？（可多选，但选择"我很少主动获取投资信息"直接标记为低分）
+    type: choice
+    options:
+      - value: 1
+        label: 我很少主动获取投资信息
+      - value: 2
+        label: 主要通过短视频、社交媒体
+      - value: 3
+        label: 主要通过财经网站、新闻客户端
+      - value: 4
+        label: 会阅读研报、公告、财报等一手信息
+    required: true
+    weight: 1.0
+
+  - id: ci_2
+    dimension_id: information
+    text: 您是否能区分"消息面"和"基本面"分析？
+    type: choice
+    options:
+      - value: 1
+        label: 完全不了解两者的区别
+      - value: 2
+        label: 听说过，但分不清
+      - value: 3
+        label: 大概知道区别，但不深入
+      - value: 4
+        label: 清楚区别，能结合使用
+    required: true
+    weight: 1.0
+
+  - id: ci_3
+    dimension_id: information
+    text: 您是否会验证信息来源的可靠性？
+    type: choice
+    options:
+      - value: 1
+        label: 从不验证，看到就信
+      - value: 2
+        label: 偶尔会怀疑，但不深究
+      - value: 3
+        label: 会查证重要信息的来源
+      - value: 4
+        label: 养成分辨信息可靠性的习惯
+    required: true
+    weight: 1.0
+
+  # 理解能力 - 复杂产品理解
+  - id: cu_1
+    dimension_id: understanding
+    text: 您是否理解"可转债"的基本运作原理？（一种可以转换成股票的债券）
+    type: choice
+    options:
+      - value: 1
+        label: 完全不了解
+      - value: 2
+        label: 听说过，但不理解
+      - value: 3
+        label: 理解基本概念
+      - value: 4
+        label: 理解运作机制和风险收益特征
+    required: true
+    weight: 1.0
+
+  - id: cu_2
+    dimension_id: understanding
+    text: 您是否理解"ETF"（交易型开放式指数基金）与普通基金的区别？
+    type: choice
+    options:
+      - value: 1
+        label: 完全不了解
+      - value: 2
+        label: 听说过，但分不清
+      - value: 3
+        label: 理解基本区别
+      - value: 4
+        label: 理解详细机制，能比较优劣
+    required: true
+    weight: 1.0
+
+  - id: cu_3
+    dimension_id: understanding
+    text: 您是否理解"美元加息"对各类资产可能产生的影响？
+    type: choice
+    options:
+      - value: 1
+        label: 完全不了解
+      - value: 2
+        label: 知道加息，但对资产影响模糊
+      - value: 3
+        label: 理解主要影响路径
+      - value: 4
+        label: 能系统分析对股票、债券、黄金等的影响
+    required: true
+    weight: 1.0
+
+  - id: cu_4
+    dimension_id: understanding
+    text: 您是否能理解并接受"任何投资都存在不确定性"这一基本原则？
+    type: choice
+    options:
+      - value: 1
+        label: 希望有绝对安全的投资
+      - value: 2
+        label: 知道有风险，但经常抱侥幸心理
+      - value: 3
+        label: 理解不确定性，能接受合理波动
+      - value: 4
+        label: 完全理解，能在不确定下做决策
+    required: true
+    weight: 1.0
+
+  - id: cu_5
+    dimension_id: understanding
+    text: 您是否了解"复利"的概念及其威力？（利滚利，即利息计入本金继续产生收益）
+    type: choice
+    options:
+      - value: 1
+        label: 完全不了解
+      - value: 2
+        label: 听说过，但不理解
+      - value: 3
+        label: 理解概念
+      - value: 4
+        label: 理解并能计算复利效应
+    required: true
+    weight: 1.0
